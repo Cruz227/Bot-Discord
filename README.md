@@ -8,7 +8,7 @@ Una solución integral y profesional para la gestión y entretenimiento en servi
 
 ##  Características Destacadas
 
-### 🛡️ Administración y Moderación
+### Administración y Moderación
 Herramientas potentes para mantener la seguridad del servidor:
 *   **Gestión de Mensajes:** Purga masiva con filtros opcionales por usuario.
 *   **Control de Acceso:** Sistemas de Expulsión (Kick) y Baneo (Ban) con notificaciones automáticas por DM.
